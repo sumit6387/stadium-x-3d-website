@@ -1,0 +1,12 @@
+{
+  "desktop": {
+    "errors": [],
+    "warnings": [
+      "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+    ],
+    "failed": [],
+    "readyMs": 14192,
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3, Unspecified Version)",
+    "fps": 21
+  }
+}

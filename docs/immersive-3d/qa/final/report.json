@@ -1,0 +1,65 @@
+{
+  "desktop": {
+    "errors": [],
+    "warnings": [
+      "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+    ],
+    "failed": [],
+    "readyMs": 39973,
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3, Unspecified Version)",
+    "fps": 51,
+    "renderInfo": {
+      "calls": 1,
+      "triangles": 1,
+      "geometries": 83,
+      "textures": 28,
+      "cam": [
+        -59,
+        215,
+        293
+      ]
+    }
+  },
+  "tablet": {
+    "errors": [],
+    "warnings": [
+      "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+    ],
+    "failed": [],
+    "readyMs": 10338,
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3, Unspecified Version)",
+    "fps": 60,
+    "renderInfo": {
+      "calls": 1,
+      "triangles": 1,
+      "geometries": 83,
+      "textures": 28,
+      "cam": [
+        39,
+        400,
+        518
+      ]
+    }
+  },
+  "mobile": {
+    "errors": [],
+    "warnings": [
+      "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+    ],
+    "failed": [],
+    "readyMs": 3145,
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3, Unspecified Version)",
+    "fps": 59,
+    "renderInfo": {
+      "calls": 1,
+      "triangles": 1,
+      "geometries": 83,
+      "textures": 28,
+      "cam": [
+        25,
+        400,
+        519
+      ]
+    }
+  }
+}

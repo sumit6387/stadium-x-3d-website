@@ -1,0 +1,136 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;800;900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#060a13; --panel:#0e1524; --line:#1d2840; --cyan:#12c2ff; --text:#f4f7fb; --muted:#8d97ab; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:#222; font-family:"Inter Tight",system-ui,sans-serif; color:var(--text); display:flex; flex-direction:column; gap:40px; padding:40px; }
+  .frame { position:relative; overflow:hidden; background:var(--bg); flex:none; }
+  .shot { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .fade-b { position:absolute; inset:0; background:linear-gradient(180deg,rgba(6,10,19,0) 30%,rgba(6,10,19,.92) 62%,var(--bg) 100%); }
+  .fade-l { position:absolute; inset:0; background:linear-gradient(90deg,var(--bg) 0%,var(--bg) 34%,rgba(6,10,19,.6) 52%,rgba(6,10,19,0) 70%); }
+  .eyebrow { font:500 15px/1 "JetBrains Mono",monospace; letter-spacing:.14em; text-transform:uppercase; color:var(--cyan); display:flex; align-items:center; gap:10px; }
+  .eyebrow::before { content:""; width:8px; height:8px; border-radius:50%; background:var(--cyan); box-shadow:0 0 12px var(--cyan); }
+  h1 { font-weight:900; letter-spacing:-.035em; line-height:.92; text-transform:uppercase; }
+  .c { color:var(--cyan); }
+  .muted { color:var(--muted); }
+  .tag { font:500 14px/1 "JetBrains Mono",monospace; color:var(--muted); letter-spacing:.06em; }
+  .pill { display:inline-flex; align-items:center; gap:10px; background:var(--cyan); color:#02121c; font-weight:700; border-radius:999px; padding:14px 26px; font-size:20px; }
+  .code { font:500 19px/1.55 "JetBrains Mono",monospace; background:#0a111e; border:1px solid var(--line); border-radius:14px; padding:22px 26px; color:#cfe8ff; }
+  .code .p { color:var(--cyan); }
+  .code .cm { color:#5d6a82; }
+  .card { background:rgba(14,21,36,.82); border:1px solid var(--line); border-radius:18px; backdrop-filter:blur(8px); }
+  .brand { position:absolute; display:flex; align-items:center; gap:10px; font:600 15px/1 "JetBrains Mono",monospace; color:var(--muted); letter-spacing:.04em; }
+  .slideno { position:absolute; right:56px; top:56px; font:500 15px/1 "JetBrains Mono",monospace; color:var(--muted); }
+</style>
+</head>
+<body>
+
+<!-- ========== LINKEDIN 1200x627 ========== -->
+<div class="frame" id="linkedin" style="width:1200px;height:627px">
+  <img class="shot" src="../docs/immersive-3d/qa/final/desktop-00-hero.png" style="object-position:right center;left:250px;width:1100px">
+  <div class="fade-l"></div>
+  <div style="position:absolute;left:64px;top:64px;width:560px">
+    <div class="eyebrow">Claude Code skill · open source</div>
+    <h1 style="font-size:66px;margin-top:26px">A PRD in.<br><span class="c">A 3D website</span><br>out.</h1>
+    <p style="font-size:21px;line-height:1.45;margin-top:24px" class="muted">immersive-3d-website-builder plans, builds and screenshot-tests an interactive 3D site, the way a creative agency would.</p>
+  </div>
+  <div class="tag" style="position:absolute;left:64px;bottom:52px">github.com/sumit6387/immersive-3d-website-builder</div>
+</div>
+
+<!-- ========== FACEBOOK 1200x630 ========== -->
+<div class="frame" id="facebook" style="width:1200px;height:630px">
+  <img class="shot" src="../docs/immersive-3d/qa/final/desktop-3x-north-seat.png" style="object-position:center 40%">
+  <div style="position:absolute;inset:0;background:linear-gradient(0deg,var(--bg) 0%,rgba(6,10,19,.85) 38%,rgba(6,10,19,.15) 75%)"></div>
+  <div style="position:absolute;left:64px;right:64px;bottom:58px;display:flex;justify-content:space-between;align-items:flex-end;gap:40px">
+    <div>
+      <div class="eyebrow">Built with one Claude Code skill</div>
+      <h1 style="font-size:64px;margin-top:22px">Pick your seat<br><span class="c">before you buy it.</span></h1>
+    </div>
+    <div class="card" style="padding:22px 26px;width:330px;flex:none">
+      <div class="tag" style="color:var(--cyan)">QA · 3 VIEWPORTS</div>
+      <div style="display:flex;gap:26px;margin-top:14px">
+        <div><div style="font-size:38px;font-weight:800">0</div><div class="muted" style="font-size:14px">console errors</div></div>
+        <div><div style="font-size:38px;font-weight:800">61</div><div class="muted" style="font-size:14px">fps desktop</div></div>
+        <div><div style="font-size:38px;font-weight:800">8</div><div class="muted" style="font-size:14px">camera views</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== INSTAGRAM CAROUSEL 1080x1350 ========== -->
+<!-- 1: hook -->
+<div class="frame" id="ig-1" style="width:1080px;height:1350px">
+  <img class="shot" src="../docs/immersive-3d/qa/final/mobile-00-hero.png" style="height:1000px;object-position:center top;top:-40px">
+  <div class="fade-b"></div>
+  <div class="slideno">01 / 05</div>
+  <div style="position:absolute;left:72px;right:72px;bottom:96px">
+    <div class="eyebrow">Claude Code skill</div>
+    <h1 style="font-size:112px;margin-top:30px">I gave Claude<br>a PRD.<br><span class="c">It built a<br>stadium.</span></h1>
+    <p class="muted" style="font-size:28px;margin-top:34px">Swipe to see how →</p>
+  </div>
+</div>
+
+<!-- 2: fly-through -->
+<div class="frame" id="ig-2" style="width:1080px;height:1350px">
+  <img class="shot" src="../docs/immersive-3d/qa/final/desktop-3x-top.png" style="height:880px;object-position:38% center">
+  <div class="fade-b"></div>
+  <div class="slideno">02 / 05</div>
+  <div style="position:absolute;left:72px;right:72px;bottom:96px">
+    <div class="eyebrow">A world, not a template</div>
+    <h1 style="font-size:96px;margin-top:28px">Fly the<br><span class="c">camera</span> anywhere.</h1>
+    <p style="font-size:30px;line-height:1.45;margin-top:30px" class="muted">Aerial, top, pitch-side, and every stand. Eight camera views, each with a floating info panel and real DOM text underneath.</p>
+  </div>
+</div>
+
+<!-- 3: seat view -->
+<div class="frame" id="ig-3" style="width:1080px;height:1350px">
+  <img class="shot" src="../docs/immersive-3d/qa/final/desktop-3x-north-seat.png" style="height:880px;object-position:20% center">
+  <div class="fade-b"></div>
+  <div class="slideno">03 / 05</div>
+  <div style="position:absolute;left:72px;right:72px;bottom:96px">
+    <div class="eyebrow">Hotspots → panels</div>
+    <h1 style="font-size:96px;margin-top:28px">See it<br>before you<br><span class="c">sit in it.</span></h1>
+    <p style="font-size:30px;line-height:1.45;margin-top:30px" class="muted">Click a stand and the camera drops you into that seat, with price, availability and the view from there.</p>
+  </div>
+</div>
+
+<!-- 4: workflow -->
+<div class="frame" id="ig-4" style="width:1080px;height:1350px;padding:96px 72px">
+  <div class="slideno">04 / 05</div>
+  <div class="eyebrow">How the skill works</div>
+  <h1 style="font-size:84px;margin-top:28px">Runs like a<br><span class="c">creative agency.</span></h1>
+  <div style="margin-top:56px;display:grid;gap:14px">
+    <div class="card" style="padding:22px 28px;display:flex;gap:24px;align-items:center"><span class="tag c" style="color:var(--cyan)">01</span><span style="font-size:28px;font-weight:600">Reads your PRD, maps features to 3D</span></div>
+    <div class="card" style="padding:22px 28px;display:flex;gap:24px;align-items:center"><span class="tag" style="color:var(--cyan)">02</span><span style="font-size:28px;font-weight:600">Asks only the questions it needs</span></div>
+    <div class="card" style="padding:22px 28px;display:flex;gap:24px;align-items:center"><span class="tag" style="color:var(--cyan)">03</span><span style="font-size:28px;font-weight:600">Creative direction + storyboard</span></div>
+    <div style="font:500 17px/1 'JetBrains Mono',monospace;color:var(--cyan);padding:6px 28px">— YOU APPROVE THE DESIGN —</div>
+    <div class="card" style="padding:22px 28px;display:flex;gap:24px;align-items:center"><span class="tag" style="color:var(--cyan)">04</span><span style="font-size:28px;font-weight:600">Builds one scene at final quality</span></div>
+    <div style="font:500 17px/1 'JetBrains Mono',monospace;color:var(--cyan);padding:6px 28px">— YOU REVIEW THE SLICE —</div>
+    <div class="card" style="padding:22px 28px;display:flex;gap:24px;align-items:center"><span class="tag" style="color:var(--cyan)">05</span><span style="font-size:28px;font-weight:600">Full build, then screenshot QA loop</span></div>
+    <div class="card" style="padding:22px 28px;display:flex;gap:24px;align-items:center"><span class="tag" style="color:var(--cyan)">06</span><span style="font-size:28px;font-weight:600">Delivery report: what's real, what's placeholder</span></div>
+  </div>
+</div>
+
+<!-- 5: install / CTA -->
+<div class="frame" id="ig-5" style="width:1080px;height:1350px">
+  <img class="shot" src="../docs/immersive-3d/qa/final/desktop-3x-interior.png" style="height:620px;object-position:30% center;opacity:.55">
+  <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,10,19,.2) 0%,var(--bg) 46%)"></div>
+  <div class="slideno">05 / 05</div>
+  <div style="position:absolute;left:72px;right:72px;top:470px">
+    <div class="eyebrow">Free · open source</div>
+    <h1 style="font-size:92px;margin-top:28px">Try it on<br><span class="c">your PRD.</span></h1>
+    <div class="code" style="margin-top:44px;font-size:21px">
+      <span class="cm"># install</span><br>
+      <span class="p">$</span> git clone github.com/sumit6387/<br>&nbsp;&nbsp;immersive-3d-website-builder<br>&nbsp;&nbsp;~/.claude/skills/immersive-3d-website-builder<br><br>
+      <span class="cm"># run in Claude Code</span><br>
+      <span class="p">/</span>immersive-3d-website-builder ./prd.pdf
+    </div>
+    <p class="muted" style="font-size:26px;margin-top:36px">Link in bio · Save this for your next landing page</p>
+  </div>
+</div>
+
+</body>
+</html>
